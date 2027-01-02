@@ -3,7 +3,7 @@
   const TEKEN = `<h2>Tekenen en animeren</h2>
 <p>Hier maak je een oefening die je niet alleen tekent, maar ook <b>laat bewegen</b>. Zo zien spelers en collega's meteen wat de bedoeling is, zonder dat je het drie keer hoeft uit te leggen. Met <b>varianten</b> laat je zien hoe dezelfde oefening ook anders kan, bijvoorbeeld moeilijker, makkelijker of met een extra verdediger.</p>
 <h2>1. Zet je veld klaar</h2>
-<ul><li>Kies linksboven half, heel of vrij veld.</li>
+<ul><li>Kies half, heel of vrij veld. Op de telefoon vind je die keuze (en Leeg) achter <b>⋯</b>. Kantel je toestel voor een breder veld.</li>
 <li>Kies onderaan <b>Spelers</b>, <b>Materiaal</b> (zoals pionnen, ballen en doelen), <b>Vlakken</b>, <b>Pijlen</b> of <b>Tekst</b> en zet ze op het veld.</li>
 <li>Met <b>✋ Verplaats</b> sleep je alles op zijn plek. Draaien doe je met het gele bolletje.</li>
 <li>Foutje? <b>↩</b> maakt ongedaan, <b>🗑</b> verwijdert wat je hebt geselecteerd.</li></ul>
